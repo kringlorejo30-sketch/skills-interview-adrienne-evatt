@@ -8,6 +8,7 @@ on:
       - 'wp-content/themes/twentytwentyfive/**'
       - 'workshop-landing.html'
       - 'canva-slides.html'
+      - 'canva-slides-images/**'
       - 'submission-content.md'
 
 jobs:
