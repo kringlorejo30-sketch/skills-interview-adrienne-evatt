@@ -43,12 +43,13 @@ jobs:
           port: 21
           local-dir: ./
           server-dir: adrienne/
-          include: workshop-landing.html
           exclude: |
             **/.git*
             **/.git*/**
             **/node_modules/**
-            wp-*/**
+            wp-admin/**
+            wp-content/**
+            wp-includes/**
             wp-*.php
             index.php
             license.txt
@@ -57,3 +58,6 @@ jobs:
             submission-content.md
             NEXT-STEPS.md
             .github/**
+            create-workshop-template.php
+            upload-to-spaceship/**
+            deploy-to-spaceship/**
