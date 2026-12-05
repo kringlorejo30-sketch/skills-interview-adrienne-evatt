@@ -9,6 +9,7 @@ on:
       - 'workshop-landing.html'
       - 'canva-slides.html'
       - 'canva-slides-images/**'
+      - 'submission.html'
       - 'submission-content.md'
 
 jobs:
