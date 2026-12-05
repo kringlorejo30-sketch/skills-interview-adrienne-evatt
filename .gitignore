@@ -1,0 +1,53 @@
+# ── SECURITY: Never commit these ─────────────────────────────────────────────
+
+# WordPress config — contains real auth keys and DB credentials
+wp-config.php
+wp-config-spaceship.php
+
+# SQLite database — contains WordPress users, passwords (hashed), all site data
+wp-content/database/
+
+# SQLite drop-in — only for local dev, breaks MySQL hosting on Spaceship
+wp-content/db.php
+
+# Debug and server logs — may expose file paths, errors, internal info
+wp-content/debug.log
+php-server.log
+php-error.log
+*.log
+
+# ── CLIENT PRIVACY: Contains Adrienne's private brief, photos, personal info ─
+client-brief/
+
+# ── LOCAL DEV ONLY ────────────────────────────────────────────────────────────
+# Root workshop-assets — these live in the theme folder, this copy is redundant
+/workshop-assets/
+
+# Temporary zip files
+*.zip
+
+# ── WORDPRESS RUNTIME: Generated automatically, not source code ───────────────
+wp-content/uploads/
+wp-content/cache/
+wp-content/upgrade/
+wp-content/backup-db/
+wp-content/backups/
+wp-content/blogs.dir/
+wp-content/advanced-cache.php
+wp-content/wp-cache-config.php
+
+# ── OS FILES ──────────────────────────────────────────────────────────────────
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+desktop.ini
+ehthumbs.db
+
+# ── EDITOR / IDE ──────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
