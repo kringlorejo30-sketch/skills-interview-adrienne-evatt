@@ -1,6 +1,7 @@
 name: Deploy to Spaceship
 
 on:
+  workflow_dispatch:
   push:
     branches: [main]
     paths:
