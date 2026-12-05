@@ -71,84 +71,109 @@ img { max-width: 100%; height: auto; display: block; }
 .wl-btn-ghost:hover { background: var(--gold); border-color: var(--gold); color: var(--white); }
 
 /* ══════════════════════════════════════════════════════════
-   NAV
+   NAV — dark, premium
 ══════════════════════════════════════════════════════════ */
 .wl-nav {
   position: sticky; top: 0; z-index: 500;
-  background: rgba(255,255,255,.97);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
-  border-bottom: 1px solid var(--border);
+  background: #0d0b09;
+  border-bottom: 1px solid rgba(184,146,58,.18);
   padding: 0 40px;
   display: flex; align-items: center; justify-content: space-between;
-  height: 68px;
-  transition: box-shadow .25s;
+  height: 70px;
+  transition: box-shadow .25s, border-color .25s;
 }
-.wl-nav.scrolled { box-shadow: 0 2px 20px rgba(0,0,0,.08); }
-.wl-nav-logo { height: 42px; width: auto; }
+.wl-nav.scrolled { box-shadow: 0 4px 32px rgba(0,0,0,.55); border-bottom-color: rgba(184,146,58,.3); }
+.wl-nav-brand { display: flex; align-items: center; gap: 14px; text-decoration: none; }
+.wl-nav-logo { height: 38px; width: auto; filter: brightness(0) invert(1); flex-shrink: 0; }
+.wl-nav-name {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.15rem; font-weight: 600; color: rgba(255,255,255,.9);
+  letter-spacing: .01em; line-height: 1.2; white-space: nowrap;
+}
+.wl-nav-name small {
+  display: block; font-family: 'Lato', sans-serif;
+  font-size: .6rem; letter-spacing: .2em; text-transform: uppercase;
+  color: var(--gold-l); font-weight: 400; margin-top: 2px;
+}
 .wl-nav-right { display: flex; align-items: center; gap: 24px; }
-.wl-nav-price { font-size: .82rem; color: var(--mid); font-weight: 400; display: none; }
+.wl-nav-price { font-size: .8rem; color: rgba(255,255,255,.38); font-weight: 400; }
 
 /* ══════════════════════════════════════════════════════════
-   HERO — full-width background image, fully responsive
+   HERO — split layout: text left · portrait right
 ══════════════════════════════════════════════════════════ */
 .wl-hero {
-  position: relative;
-  min-height: 92vh;
+  background:
+    radial-gradient(ellipse 60% 85% at 18% 55%, rgba(184,146,58,.13) 0%, transparent 62%),
+    linear-gradient(148deg, #0c0a07 0%, #1b1610 55%, #0c0a07 100%);
+  min-height: calc(100vh - 70px);
   display: flex;
   align-items: center;
   overflow: hidden;
-  background: var(--dark);
 }
-.wl-hero-bg {
-  position: absolute;
-  inset: 0;
-  background-image: url('/adrienne/wp-content/themes/twentytwentyfive/workshop-assets/adrienne-professional.jpg');
-  background-size: cover;
-  background-position: center top;
-  opacity: .38;
-}
-.wl-hero-overlay {
-  position: absolute;
-  inset: 0;
-  background: linear-gradient(105deg, rgba(24,24,24,.97) 38%, rgba(24,24,24,.55) 65%, rgba(24,24,24,.25) 100%);
-}
-.wl-hero-content {
-  position: relative;
-  z-index: 2;
+.wl-hero-inner {
   width: 100%;
-  max-width: 1080px;
+  max-width: 1100px;
   margin: 0 auto;
-  padding: 100px 40px 100px;
+  padding: 0 40px;
 }
-.wl-hero-inner { max-width: 620px; }
+.wl-hero-grid {
+  display: grid;
+  grid-template-columns: 1fr 400px;
+  gap: 72px;
+  align-items: center;
+  padding: 80px 0;
+}
 .wl-hero-eyebrow {
-  display: inline-block; font-size: .7rem; font-weight: 700;
+  display: inline-block; font-size: .68rem; font-weight: 700;
   letter-spacing: .2em; text-transform: uppercase;
-  color: var(--gold-l); margin-bottom: 20px;
-  border: 1px solid rgba(212,175,106,.35);
-  padding: 6px 14px; border-radius: 2px;
+  color: var(--gold-l); margin-bottom: 24px;
+  border: 1px solid rgba(212,175,106,.3);
+  padding: 7px 14px; border-radius: 2px;
 }
 .wl-hero h1 {
   font-family: 'Cormorant Garamond', serif;
-  font-size: clamp(2.8rem, 6vw, 5rem);
-  font-weight: 600; line-height: 1.07;
+  font-size: clamp(2.9rem, 5.5vw, 5rem);
+  font-weight: 600; line-height: 1.06;
   color: var(--white); margin-bottom: 24px;
 }
 .wl-hero h1 em { font-style: italic; color: var(--gold-l); }
 .wl-hero-sub {
-  font-size: clamp(1rem, 1.8vw, 1.1rem);
-  color: rgba(255,255,255,.75);
-  font-weight: 300; line-height: 1.8;
-  margin-bottom: 36px; max-width: 540px;
+  font-size: clamp(.97rem, 1.6vw, 1.08rem);
+  color: rgba(255,255,255,.65);
+  font-weight: 300; line-height: 1.85;
+  margin-bottom: 36px; max-width: 500px;
 }
 .wl-hero-cta { display: flex; align-items: center; flex-wrap: wrap; gap: 16px; margin-bottom: 32px; }
 .wl-hero-trust {
   display: flex; flex-wrap: wrap; gap: 20px;
-  font-size: .78rem; color: rgba(255,255,255,.45);
+  font-size: .76rem; color: rgba(255,255,255,.38);
   letter-spacing: .04em;
 }
 .wl-hero-trust span::before { content: "✓ "; color: var(--gold-l); font-weight: 700; }
+
+/* Portrait column */
+.wl-hero-photo { display: flex; justify-content: center; align-items: center; }
+.wl-hero-photo-frame { position: relative; width: 100%; }
+.wl-hero-photo-frame::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  transform: translate(18px, 18px);
+  border: 2px solid rgba(184,146,58,.3);
+  border-radius: 3px;
+  pointer-events: none;
+}
+.wl-hero-portrait {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  aspect-ratio: 3/4;
+  object-fit: cover;
+  object-position: center top;
+  border-radius: 3px;
+  display: block;
+  box-shadow: 0 32px 72px rgba(0,0,0,.6);
+}
 
 /* ══════════════════════════════════════════════════════════
    PROOF BAR
@@ -461,6 +486,20 @@ img { max-width: 100%; height: auto; display: block; }
 /* ══════════════════════════════════════════════════════════
    RESPONSIVE
 ══════════════════════════════════════════════════════════ */
+/* Hero grid stacks at 960px */
+@media (max-width: 960px) {
+  .wl-hero-grid {
+    grid-template-columns: 1fr;
+    gap: 44px;
+    padding: 60px 0 50px;
+    text-align: center;
+  }
+  .wl-hero-photo { order: -1; }
+  .wl-hero-photo-frame { max-width: 280px; margin: 0 auto; }
+  .wl-hero-cta { justify-content: center; }
+  .wl-hero-trust { justify-content: center; }
+  .wl-hero-sub { max-width: 100%; }
+}
 @media (max-width: 900px) {
   .wl-cards { grid-template-columns: repeat(2, 1fr); }
   .wl-testimonials { grid-template-columns: repeat(2, 1fr); }
@@ -470,12 +509,12 @@ img { max-width: 100%; height: auto; display: block; }
 }
 @media (max-width: 680px) {
   .wl-nav { padding: 0 20px; height: 60px; }
-  .wl-nav-logo { height: 36px; }
-  .wl-hero { min-height: 100svh; }
-  .wl-hero-content { padding: 80px 24px 100px; }
-  .wl-hero-inner { max-width: 100%; }
+  .wl-nav-logo { height: 32px; }
+  .wl-nav-name { display: none; }
+  .wl-hero-inner { padding: 0 24px; }
+  .wl-hero-grid { padding: 50px 0 40px; }
   .wl-hero h1 { font-size: clamp(2.4rem, 10vw, 3rem); }
-  .wl-hero-cta { flex-direction: column; align-items: flex-start; }
+  .wl-hero-cta { flex-direction: column; align-items: center; }
   .wl-hero-cta .wl-btn { width: 100%; text-align: center; }
   .wl-container, .wl-narrow { padding: 0 20px; }
   .wl-section { padding: 64px 0; }
@@ -494,7 +533,6 @@ img { max-width: 100%; height: auto; display: block; }
 }
 @media (max-width: 400px) {
   .wl-nav-price { display: none; }
-  .wl-btn-dark span { display: none; }
 }
 </style>
 
@@ -502,31 +540,44 @@ img { max-width: 100%; height: auto; display: block; }
 
 <!-- ══ NAV ══════════════════════════════════════════════════ -->
 <nav class="wl-nav" id="wlNav">
-  <img src="/adrienne/wp-content/themes/twentytwentyfive/workshop-assets/ae-logo.png" alt="Adrienne Evatt Coaching" class="wl-nav-logo">
+  <a href="#" class="wl-nav-brand">
+    <img src="/adrienne/wp-content/themes/twentytwentyfive/workshop-assets/ae-logo.png" alt="Adrienne Evatt Coaching" class="wl-nav-logo">
+    <span class="wl-nav-name">Adrienne Evatt<small>Coaching</small></span>
+  </a>
   <div class="wl-nav-right">
     <span class="wl-nav-price">Workshop · $49</span>
-    <button class="wl-btn wl-btn-dark" onclick="wlOpen()">Get Access — $49</button>
+    <button class="wl-btn" onclick="wlOpen()">Get Access — $49</button>
   </div>
 </nav>
 
 <!-- ══ HERO ══════════════════════════════════════════════════ -->
 <section class="wl-hero" id="wlHero">
-  <div class="wl-hero-bg"></div>
-  <div class="wl-hero-overlay"></div>
-  <div class="wl-hero-content">
-    <div class="wl-hero-inner">
-      <span class="wl-hero-eyebrow">Recorded Workshop · Instant Access · $49</span>
-      <h1>Stop Overworking.<br><em>Start Overearning.</em></h1>
-      <p class="wl-hero-sub">A 90-minute workshop for business owners and professionals ready to earn more, reclaim their time, and build a life they actually love — without burning out in the process.</p>
-      <div class="wl-hero-cta">
-        <button class="wl-btn wl-btn-lg" onclick="wlOpen()">Yes — I Want This Workshop</button>
+  <div class="wl-hero-inner">
+    <div class="wl-hero-grid">
+
+      <!-- Text: left -->
+      <div class="wl-hero-text">
+        <span class="wl-hero-eyebrow">Recorded Workshop · Instant Access · $49</span>
+        <h1>Stop Overworking.<br><em>Start Overearning.</em></h1>
+        <p class="wl-hero-sub">A 90-minute workshop for business owners and professionals ready to earn more, reclaim their time, and build a life they actually love — without burning out in the process.</p>
+        <div class="wl-hero-cta">
+          <button class="wl-btn wl-btn-lg" onclick="wlOpen()">Yes — I Want This Workshop</button>
+        </div>
+        <div class="wl-hero-trust">
+          <span>One-time $49 payment</span>
+          <span>Watch immediately</span>
+          <span>Lifetime access</span>
+          <span>30-day guarantee</span>
+        </div>
       </div>
-      <div class="wl-hero-trust">
-        <span>One-time $49 payment</span>
-        <span>Watch immediately</span>
-        <span>Lifetime access</span>
-        <span>30-day guarantee</span>
+
+      <!-- Portrait: right -->
+      <div class="wl-hero-photo">
+        <div class="wl-hero-photo-frame">
+          <img src="/adrienne/wp-content/themes/twentytwentyfive/workshop-assets/adrienne-professional.jpg" alt="Adrienne Evatt" class="wl-hero-portrait">
+        </div>
       </div>
+
     </div>
   </div>
 </section>
