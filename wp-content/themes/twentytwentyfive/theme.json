@@ -728,6 +728,11 @@
 			"name": "page-no-title",
 			"postTypes": ["page"],
 			"title": "Page No Title"
+		},
+		{
+			"name": "workshop-landing",
+			"postTypes": ["page"],
+			"title": "Workshop Landing"
 		}
 	]
 }
