@@ -28,7 +28,7 @@ jobs:
           password: ${{ secrets.FTP_PASSWORD }}
           port: 21
           local-dir: wp-content/themes/twentytwentyfive/
-          server-dir: adrienne/wp-content/themes/twentytwentyfive/
+          server-dir: wp-content/themes/twentytwentyfive/
           dangerous-clean-slate: true
           exclude: |
             **/.git*
@@ -43,7 +43,7 @@ jobs:
           password: ${{ secrets.FTP_PASSWORD }}
           port: 21
           local-dir: ./
-          server-dir: adrienne/
+          server-dir: ./
           exclude: |
             **/.git*
             **/.git*/**
