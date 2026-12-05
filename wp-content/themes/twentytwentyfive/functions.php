@@ -190,3 +190,17 @@ add_action( 'wp_enqueue_scripts', function() {
 
 // Hide admin bar on the frontend so it doesn't overlap the sticky nav.
 add_filter( 'show_admin_bar', '__return_false' );
+
+// Explicitly register Workshop Landing as a block template so it appears in the FSE template picker.
+add_action( 'init', function() {
+	if ( function_exists( 'register_block_template' ) ) {
+		register_block_template(
+			'twentytwentyfive//workshop-landing',
+			array(
+				'title'      => 'Workshop Landing',
+				'post_types' => array( 'page' ),
+				'content'    => file_get_contents( get_template_directory() . '/templates/workshop-landing.html' ),
+			)
+		);
+	}
+} );
