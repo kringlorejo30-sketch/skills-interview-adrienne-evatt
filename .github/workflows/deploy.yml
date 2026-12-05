@@ -29,6 +29,7 @@ jobs:
           port: 21
           local-dir: wp-content/themes/twentytwentyfive/
           server-dir: adrienne/wp-content/themes/twentytwentyfive/
+          dangerous-clean-slate: true
           exclude: |
             **/.git*
             **/.git*/**
