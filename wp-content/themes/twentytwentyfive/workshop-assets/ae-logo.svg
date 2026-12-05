@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 48" fill="none">
+  <!-- AE monogram -->
+  <text x="2" y="38" font-family="Georgia,'Times New Roman',serif" font-size="40" font-weight="600" fill="#B8923A" letter-spacing="-1">AE</text>
+  <!-- Divider -->
+  <rect x="68" y="8" width="1.2" height="32" fill="#B8923A" fill-opacity="0.45"/>
+  <!-- Name -->
+  <text x="80" y="24" font-family="Georgia,'Times New Roman',serif" font-size="14" font-weight="600" fill="#B8923A" letter-spacing="0.4">Adrienne Evatt</text>
+  <!-- Sub label -->
+  <text x="81" y="38" font-family="Arial,Helvetica,sans-serif" font-size="8.5" fill="#C4A050" letter-spacing="3.2">COACHING</text>
+</svg>

@@ -60,5 +60,6 @@ jobs:
             NEXT-STEPS.md
             .github/**
             create-workshop-template.php
+            set-homepage.php
             upload-to-spaceship/**
             deploy-to-spaceship/**

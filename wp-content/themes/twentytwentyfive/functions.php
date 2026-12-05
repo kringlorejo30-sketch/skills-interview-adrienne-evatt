@@ -204,3 +204,70 @@ add_action( 'init', function() {
 		);
 	}
 } );
+
+// Workshop page: override document title
+add_filter( 'document_title_parts', function( $parts ) {
+	if ( is_page( 'workshop' ) ) {
+		$parts['title']   = 'Stop Overworking. Start Overearning.';
+		$parts['site']    = 'Adrienne Evatt Coaching';
+		unset( $parts['tagline'] );
+	}
+	return $parts;
+} );
+
+// Workshop page: inject meta description, Open Graph, Twitter Card, and JSON-LD schema
+add_action( 'wp_head', function() {
+	if ( ! is_page( 'workshop' ) ) {
+		return;
+	}
+
+	$title       = 'Stop Overworking. Start Overearning. | Adrienne Evatt Coaching';
+	$description = 'A 90-minute recorded workshop for business owners ready to earn more, reclaim their time, and build a life they love — without burning out. One-time $49. Instant access.';
+	$url         = home_url( '/workshop/' );
+	$image       = home_url( '/wp-content/themes/twentytwentyfive/workshop-assets/adrienne-professional.jpg' );
+	?>
+<meta name="description" content="<?php echo esc_attr( $description ); ?>">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="<?php echo esc_url( $url ); ?>">
+<meta property="og:type" content="product">
+<meta property="og:title" content="<?php echo esc_attr( $title ); ?>">
+<meta property="og:description" content="<?php echo esc_attr( $description ); ?>">
+<meta property="og:url" content="<?php echo esc_url( $url ); ?>">
+<meta property="og:image" content="<?php echo esc_url( $image ); ?>">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:site_name" content="Adrienne Evatt Coaching">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="<?php echo esc_attr( $title ); ?>">
+<meta name="twitter:description" content="<?php echo esc_attr( $description ); ?>">
+<meta name="twitter:image" content="<?php echo esc_url( $image ); ?>">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Course",
+  "name": "The Business Owner's Breakthrough Workshop",
+  "description": "<?php echo esc_js( $description ); ?>",
+  "url": "<?php echo esc_url( $url ); ?>",
+  "image": "<?php echo esc_url( $image ); ?>",
+  "provider": {
+    "@type": "Person",
+    "name": "Adrienne Evatt",
+    "url": "https://adrienneevatt.com",
+    "jobTitle": "Business Coach"
+  },
+  "offers": {
+    "@type": "Offer",
+    "price": "49.00",
+    "priceCurrency": "USD",
+    "availability": "https://schema.org/InStock",
+    "url": "<?php echo esc_url( $url ); ?>"
+  },
+  "hasCourseInstance": {
+    "@type": "CourseInstance",
+    "courseMode": "online",
+    "courseWorkload": "PT90M"
+  }
+}
+</script>
+	<?php
+}, 2 );
