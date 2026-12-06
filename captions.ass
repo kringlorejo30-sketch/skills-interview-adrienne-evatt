@@ -1,0 +1,43 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Arial,88,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,3,0,1,8,0,2,60,60,160,0
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.13,0:00:00.94,Cap,,0,0,0,,IT'S A {\c&H00FFFF&}RED{\r}
+Dialogue: 0,0:00:00.94,0:00:02.02,Cap,,0,0,0,,FLAG. THE {\c&H00FFFF&}RED{\r}
+Dialogue: 0,0:00:02.02,0:00:02.52,Cap,,0,0,0,,FLAG IS WHEN
+Dialogue: 0,0:00:02.52,0:00:03.24,Cap,,0,0,0,,YOU START THINKING
+Dialogue: 0,0:00:03.24,0:00:04.01,Cap,,0,0,0,,THAT YOU CAN'T
+Dialogue: 0,0:00:04.01,0:00:04.09,Cap,,0,0,0,,DO
+Dialogue: 0,0:00:04.09,0:00:05.05,Cap,,0,0,0,,ANYTHING BECAUSE YOU
+Dialogue: 0,0:00:05.05,0:00:06.74,Cap,,0,0,0,,DON'T KNOW {\c&H00FFFF&}HOW.{\r}
+Dialogue: 0,0:00:07.67,0:00:08.56,Cap,,0,0,0,,THIS IS THE
+Dialogue: 0,0:00:08.56,0:00:09.06,Cap,,0,0,0,,DEATH OF SO
+Dialogue: 0,0:00:09.06,0:00:09.69,Cap,,0,0,0,,MANY GREAT BUSINESS
+Dialogue: 0,0:00:09.69,0:00:11.38,Cap,,0,0,0,,IDEAS, PROJECTS, AMAZING
+Dialogue: 0,0:00:11.38,0:00:13.14,Cap,,0,0,0,,ADVENTURES, AND MORE.
+Dialogue: 0,0:00:13.38,0:00:14.58,Cap,,0,0,0,,{\c&H00FFFF&}FLIP{\r} THE SCRIPT.
+Dialogue: 0,0:00:15.38,0:00:17.44,Cap,,0,0,0,,{\c&H00FFFF&}FLIP{\r} IT. IT'S
+Dialogue: 0,0:00:17.44,0:00:17.66,Cap,,0,0,0,,NOT
+Dialogue: 0,0:00:17.66,0:00:18.16,Cap,,0,0,0,,THAT YOU DON'T
+Dialogue: 0,0:00:18.16,0:00:19.69,Cap,,0,0,0,,KNOW {\c&H00FFFF&}HOW.{\r} YOU
+Dialogue: 0,0:00:19.69,0:00:20.37,Cap,,0,0,0,,NEED TO KNOW
+Dialogue: 0,0:00:20.37,0:00:25.26,Cap,,0,0,0,,{\c&H00FFFF&}WHAT.{\r} THE QUESTION
+Dialogue: 0,0:00:25.26,0:00:27.32,Cap,,0,0,0,,ISN'T {\c&H00FFFF&}HOW.{\r} IT'S
+Dialogue: 0,0:00:27.32,0:00:27.51,Cap,,0,0,0,,{\c&H00FFFF&}WHAT?{\r}
+Dialogue: 0,0:00:27.51,0:00:27.98,Cap,,0,0,0,,{\c&H00FFFF&}WHAT{\r} DO YOU
+Dialogue: 0,0:00:27.98,0:00:28.96,Cap,,0,0,0,,WANT? WHAT'S THE
+Dialogue: 0,0:00:28.96,0:00:30.17,Cap,,0,0,0,,ANSWER? WHAT'S THE
+Dialogue: 0,0:00:30.17,0:00:31.64,Cap,,0,0,0,,QUESTION? YOU NEED
+Dialogue: 0,0:00:31.64,0:00:32.17,Cap,,0,0,0,,A GOOD QUESTION.
+Dialogue: 0,0:00:32.34,0:00:32.92,Cap,,0,0,0,,WHAT'S THE {\c&H00FFFF&}GOAL?{\r}
+Dialogue: 0,0:00:33.74,0:00:34.35,Cap,,0,0,0,,THIS IS {\c&H00FFFF&}HOW{\r}
+Dialogue: 0,0:00:34.35,0:00:35.00,Cap,,0,0,0,,THE ROADBLOCK, THIS
